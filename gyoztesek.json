@@ -1,8 +1,20 @@
 [
-    "John Doe",
-    "Jake White",
-    "Jerry Blue",
-    "James Purple",
-    "Jordan Gray",
-    "Jocelyn Black"
+    {
+        "zsoké": "John Doe"
+    },
+    {
+        "zsoké": "Jake White"
+    },
+    {
+        "zsoké": "Jerry Blue"
+    },
+    {
+        "zsoké": "James Purple"
+    },
+    {
+        "zsoké": "Jordan Gray"
+    },
+    {
+        "zsoké": "Jocelyn Black"
+    }
 ]

@@ -17,7 +17,7 @@ for verseny in versenyek:
 gyoztesek=[]
 for gyoztes in versenyek:
     if gyoztes["helyezés"]==1:
-            gyoztesek.append(gyoztes["zsoké"])
+            gyoztesek.append({"zsoké":gyoztes["zsoké"]})
 
 print(f"A győztesek a következők: {gyoztesek}")
 
